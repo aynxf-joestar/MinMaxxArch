@@ -1,0 +1,56 @@
+set window-title-basename "true"
+set selection-clipboard "clipboard"
+
+# Rosé Pine Moon color theme for Zathura
+# Base: #232136, Surface: #2a283e, Overlay: #393552
+# Muted: #6e6a86, Text: #e0def4, Love/Red: #eb6f92
+# Gold/Orange: #f6c177, Pine: #31748f, Iris: #c4a7e7
+
+set notification-error-bg       rgba(235,111,146,1)   # Love (Red)
+set notification-error-fg       rgba(224,222,244,1)   # Text
+set notification-warning-bg     rgba(246,193,119,1)   # Gold (Orange)
+set notification-warning-fg     rgba(42,40,62,1)      # Surface
+set notification-bg             rgba(35,33,54,1)      # Base
+set notification-fg             rgba(224,222,244,1)   # Text
+
+set completion-bg               rgba(35,33,54,1)      # Base
+set completion-fg               rgba(110,106,134,1)   # Muted
+set completion-group-bg         rgba(35,33,54,1)      # Base
+set completion-group-fg         rgba(110,106,134,1)   # Muted
+set completion-highlight-bg     rgba(42,40,62,1)      # Surface
+set completion-highlight-fg     rgba(224,222,244,1)   # Text
+
+set index-bg                    rgba(35,33,54,1)      # Base
+set index-fg                    rgba(224,222,244,1)   # Text
+set index-active-bg             rgba(42,40,62,1)      # Surface
+set index-active-fg             rgba(224,222,244,1)   # Text
+
+set inputbar-bg                 rgba(35,33,54,1)      # Base
+set inputbar-fg                 rgba(224,222,244,1)   # Text
+set statusbar-bg                rgba(35,33,54,1)      # Base
+set statusbar-fg                rgba(224,222,244,1)   # Text
+
+set highlight-color             rgba(246,193,119,0.5) # Gold
+set highlight-active-color      rgba(196,167,231,0.5) # Iris (Pink)
+
+set default-bg                  rgba(35,33,54,1)      # Base
+set default-fg                  rgba(224,222,244,1)   # Text
+
+set font                        "JetBrainsMono Nerd Font Medium 9"
+
+set render-loading              true
+set render-loading-fg           rgba(35,33,54,1)      # Base
+set render-loading-bg           rgba(224,222,244,1)   # Text
+
+#
+# Recolor mode settings
+#
+
+set recolor-lightcolor          rgba(35,33,54,1)      # Base
+set recolor-darkcolor           rgba(224,222,244,1)   # Text
+
+#
+# Startup options
+#
+set adjust-open width
+set recolor false
